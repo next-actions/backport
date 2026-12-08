@@ -44,6 +44,8 @@ jobs:
 * **user (required)**: GitHub user with fork where pull request branch will be created
 * **token (required)**: Token that allows to push to the fork (user) repository
 * **pattern (optional)**: Regular expression with one capture group to match branch name in label, default to `^backport-to-(.*)`
+* **include_labels (optional)**: List of GitHub labels to set in the backport PR, label must be set in the original PR
+* **set_labels (optional)**: List of GitHub labels to always set in the backport PR
 
 ## Difference from other auto-backport actions
 
